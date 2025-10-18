@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* raise z-index within shadow DOM if needed */
+:host, :host * { box-sizing: border-box; }
